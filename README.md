@@ -66,7 +66,6 @@ Seguir creciendo como desarrollador full stack, mejorar mis habilidades de arqui
 
 ## 📫 Contacto
 
-- GitHub: [https://github.com/BIGGUZMAN] 
 - LinkedIn: [https://www.linkedin.com/in/aaron-guzm%C3%A1n-340577239/] 
 -
 
